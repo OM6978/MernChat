@@ -1,4 +1,4 @@
-# ✨ Chatterly ✨
+# ✨ MERNChat ✨
 
 > 💬 A modern, feature-rich real-time chat application built with the MERN stack
 
